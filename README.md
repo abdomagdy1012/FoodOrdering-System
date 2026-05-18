@@ -14,11 +14,4 @@
 
 **Other:** Power BI, Agile Scrum, Azure, TFS
 
-## Team members
-
-- [@Ahmed Bahgat](https://github.com/Ahmed-Bahgat01)
-- [@Ahmed Hamza](https://github.com/ahmedyrhamza)
-- [@Mahmoud AbdElGawad](https://github.com/MahmoudAbdElGawadRashwan)
-- [@Mohamed Khaled](https://github.com/Mohamedkh30)
-- [@Mohand Ayman](https://github.com/mohandayman)
 
